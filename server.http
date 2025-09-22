@@ -1,0 +1,21 @@
+GET http://localhost:3333/transactions
+
+
+###
+
+GET http://localhost:3333/transactions/b3a256e7-70eb-49c6-82ff-57319a250d63
+
+###
+
+GET http://localhost:3333/transactions/summary
+
+###
+
+POST http://localhost:3333/transactions
+Content-Type: application/json
+
+{
+  "title": "Freelance de website",
+  "amount": 1000,
+  "type": "credit"
+} 
